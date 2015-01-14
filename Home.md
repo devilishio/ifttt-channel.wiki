@@ -20,3 +20,9 @@ User-Agent: IFTTT production
 
 <?xml version="1.0" ?><methodCall><methodName>metaWeblog.getRecentPosts</methodName><params><param><value><i4>0</i4></value></param><param><value><string>myuser</string></value></param><param><value><string>mypass</string></value></param><param><value><i4>1</i4></value></param></params></methodCall>
 ```
+
+Curl this for testing response:
+
+```
+curl -v -X POST -H "Content-Type: text/xml" -d '<?xml version="1.0" ?><methodCall><methodName>mt.supportedMethods</methodName><params><param><value><i4>0</i4></value></param></params></methodCall>' http://localhost:1234/xmlrpc.php
+```
