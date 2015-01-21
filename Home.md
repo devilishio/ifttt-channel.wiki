@@ -1,3 +1,5 @@
+Important: Disable IFFT's URL shortening (via settings menu) so that calls go directly to your webhook.
+
 Stuff IFTTT sends us when activating the channel. We need to act like a Wordpress blog when responding:
 
 ```
